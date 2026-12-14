@@ -43,65 +43,106 @@
 <body>
   <h1>Privacy Policy for Cardinality</h1>
   <div class="meta">
-    <strong>Last updated:</strong> 13.12.2026<br>
+    <strong>Last updated:</strong> 14.12.2026<br>
     <strong>Developer:</strong> Simplex Games, T&uuml;rkiye<br>
     <strong>Contact:</strong> <a href="mailto:4color@simplexgames.net">4color@simplexgames.net</a>
   </div>
 
-  <p>Cardinality (&ldquo;the game&rdquo;) is a single-player card pack game made by Simplex Games. This policy covers the Android and PC versions.</p>
+  <p>Cardinality (&ldquo;the game&rdquo;) is a card pack game made by Simplex Games (&ldquo;we&rdquo;, &ldquo;us&rdquo;). This policy covers the Android and PC versions. Simplex Games is the controller of the personal data described here.</p>
 
   <h2>1. The short version</h2>
-  <p>The game itself does not collect, send or sell any personal information. It has no accounts and no analytics. Your progress is saved on your own device. On Android the game offers optional video ads, which you choose to watch for a reward; those ads come from Google AdMob, which collects some device data as described below. Nothing about ads applies to the PC version.</p>
-
-  <h2>2. What stays on your device</h2>
   <ul>
-    <li><strong>Your save:</strong> your cards, coins, progress, achievements and settings. It is kept in the game&rsquo;s own storage on your phone or computer and is never sent to us.</li>
-    <li><strong>Backups:</strong> on Android, the system may back up the game&rsquo;s save to your Google account (Android Auto Backup), so it can come back on a new phone. That backup is handled by Google under its own privacy policy; we cannot see it. You can turn it off in your phone&rsquo;s backup settings.</li>
+    <li><strong>On Android, you sign in with Google</strong> and your save is kept on our servers (Google Firebase, in the EU), so your progress is safe and follows you to a new phone.</li>
+    <li>We keep only what that needs: your account&rsquo;s email and Google ID, your save, and a record of what you&rsquo;ve bought.</li>
+    <li>Purchases and subscriptions are paid through Google Play. We never see your payment details.</li>
+    <li>Optional video ads come from Google AdMob, which collects some device data.</li>
+    <li>We don&rsquo;t sell your data, and the game has no analytics or tracking of its own.</li>
+    <li>You can delete your account and all its data at any time (section 9).</li>
+    <li>The PC version has no account, no server and no ads: everything stays on your computer.</li>
   </ul>
 
-  <h2>3. Purchases (Android)</h2>
-  <p>In-app purchases are handled entirely by Google Play. We never see your name, email address or payment details. The game receives only a purchase token from Google Play, which it uses to deliver the item and stores in your save so the same purchase is not delivered twice. Google&rsquo;s privacy policy covers the payment itself: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+  <h2>2. Your account (Android)</h2>
+  <p>To play on Android you sign in with your Google account, through Google&rsquo;s own sign-in sheet. Older accounts may use an email address and password instead. The sign-in is handled by <strong>Firebase Authentication</strong> (Google LLC), which gives us:</p>
+  <ul>
+    <li>your <strong>email address</strong>, and the <strong>name and profile picture</strong> on your Google account (we don&rsquo;t show or use the name or picture);</li>
+    <li>a <strong>user ID</strong> for your account, and when it was created and last signed in.</li>
+  </ul>
+  <p>We use these only to sign you in, keep your save attached to your account and answer your support requests. To stay signed in, the game keeps a sign-in token on your phone, in storage that isn&rsquo;t backed up.</p>
 
-  <h2>4. Sharing</h2>
-  <p>When you tap SHARE, the game makes a screenshot and opens your phone&rsquo;s own share sheet. Nothing is sent anywhere unless you choose an app to share it with.</p>
+  <h2>3. Your save in the cloud (Android)</h2>
+  <p>Your progress (cards, coins, Seals, perks, cosmetics, settings and statistics) is uploaded to <strong>Cloud Firestore</strong> while you play, and we keep your latest save plus the three before it, so a bad upload can be undone. The game also keeps a copy on your phone. The server checks that a save belongs to your account before accepting it; we don&rsquo;t read saves except to fix a problem you report.</p>
+  <p>The servers are Google Cloud&rsquo;s, in <strong>Frankfurt, Germany (europe-west3)</strong>. Google may handle data in other countries under its own safeguards.</p>
+
+  <h2>4. Purchases and subscriptions (Android)</h2>
+  <p>Purchases and Club subscriptions are paid through <strong>Google Play</strong>. We never see your card or payment details. When you buy something, the game sends Google&rsquo;s purchase token to our server, which asks Google Play to confirm it and then delivers the item. We keep:</p>
+  <ul>
+    <li>which product you bought and which account it went to;</li>
+    <li>a <strong>one-way fingerprint of the Google Play order number</strong> (not the order number itself), so the same purchase can&rsquo;t be delivered twice or moved to another account;</li>
+    <li>for subscriptions, the date the current period ends, so the game knows the Club is active.</li>
+  </ul>
+  <p>Google&rsquo;s privacy policy covers the payment itself: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. You manage or cancel subscriptions in Google Play (<a href="https://play.google.com/store/account/subscriptions">play.google.com/store/account/subscriptions</a>), not in the game.</p>
 
   <h2>5. Optional ads (Android)</h2>
   <p>Some screens offer a button marked with a film reel: a short video ad, for a reward in the game (for example double income for three minutes). Ads never play unless you press that button, and nothing in the game requires them.</p>
   <p>The ads are served by <strong>Google AdMob</strong> (Google LLC). To show and measure ads, and to prevent fraud, Google may collect:</p>
   <ul>
-    <li>your device&rsquo;s <strong>advertising ID</strong> and other device identifiers</li>
-    <li>your <strong>approximate location</strong>, from your IP address</li>
-    <li>information about your <strong>device and the app</strong>, including crash and performance data</li>
-    <li>how you <strong>interact with the ads</strong></li>
+    <li>your device&rsquo;s <strong>advertising ID</strong> and other device identifiers;</li>
+    <li>your <strong>approximate location</strong>, from your IP address;</li>
+    <li>information about your <strong>device and the app</strong>, including crash and performance data;</li>
+    <li>how you <strong>interact with the ads</strong>.</li>
   </ul>
-  <p>We do not receive this data. In the European Economic Area, the UK and Switzerland the game asks for your consent first (Google&rsquo;s consent form) and shows only limited, non-personalised ads if you decline; you can change your choice at any time in SETTINGS &gt; HELP &gt; AD PRIVACY. You can also reset or delete your advertising ID in your phone&rsquo;s settings (Settings &gt; Google &gt; Ads, or Settings &gt; Privacy &gt; Ads).</p>
-  <p>How Google uses this data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+  <p>We do not receive this data. In the European Economic Area, the UK and Switzerland the game asks for your consent first (Google&rsquo;s consent form) and shows only limited, non-personalised ads if you decline; you can change your choice at any time in SETTINGS &gt; HELP &gt; AD PRIVACY. You can also reset or delete your advertising ID in your phone&rsquo;s settings. How Google uses this data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
 
-  <h2>6. Steam (PC)</h2>
-  <p>If you play on Steam, Steam may record your achievements and play time under Valve&rsquo;s privacy policy. The game sends Steam only achievement unlocks.</p>
-
-  <h2>7. Permissions (Android)</h2>
+  <h2>6. Other services we rely on</h2>
   <ul>
-    <li><strong>Internet:</strong> used by Google Play to process purchases, and to load the optional ads.</li>
-    <li><strong>Advertising ID:</strong> added by Google&rsquo;s ads library, so AdMob can show and measure ads (see above).</li>
-    <li><strong>Vibrate:</strong> for haptic feedback.</li>
-    <li><strong>Bluetooth:</strong> lets you use a wireless game controller.</li>
-    <li><strong>Notifications (optional):</strong> only if you turn on reminders. They&rsquo;re set on your phone by the game itself (for example &ldquo;Pip&rsquo;s post is in&rdquo;); nothing is sent to or from a server.</li>
+    <li><strong>Google Play</strong> checks that the game was installed from Google Play (licence and integrity checks), under Google&rsquo;s privacy policy.</li>
+    <li><strong>Server logs:</strong> Google Cloud records each request to our server (time, IP address, device type and result), and our code logs error codes. These logs never contain your save, and are kept for up to 30 days.</li>
+    <li><strong>Sharing:</strong> when you tap SHARE, the game makes a screenshot and opens your phone&rsquo;s share sheet. Nothing is sent anywhere unless you choose an app.</li>
+    <li><strong>Steam (PC):</strong> Steam may record your achievements and play time under Valve&rsquo;s privacy policy. The game sends Steam only achievement unlocks.</li>
   </ul>
-  <p>The game does not ask for your location, contacts, camera, microphone, files or any other personal data.</p>
 
-  <h2>8. Deleting your data</h2>
-  <p>Everything the game keeps is on your device: uninstalling the game or clearing its data in your phone&rsquo;s settings deletes it. The advertising data described above is held by Google; you can reset or delete your advertising ID in your phone&rsquo;s settings, and manage Google&rsquo;s ad data at <a href="https://myadcenter.google.com">myadcenter.google.com</a>.</p>
+  <h2>7. Why we use your data (legal bases)</h2>
+  <ul>
+    <li>Your account, cloud save and purchases: to provide the game you asked for (performance of a contract).</li>
+    <li>Preventing duplicate or fraudulent purchase delivery, and keeping the service secure: our legitimate interests.</li>
+    <li>Personalised ads in the EEA, UK and Switzerland: your consent, which you can withdraw in SETTINGS &gt; HELP &gt; AD PRIVACY.</li>
+    <li>Keeping purchase records where tax or consumer law requires it: legal obligation.</li>
+  </ul>
 
-  <h2>9. Children</h2>
-  <p>The game is not directed at children under 13, and it collects no personal information from anyone.</p>
+  <h2>8. How long we keep it</h2>
+  <ul>
+    <li>Your account and cloud save: until you delete your account (section 9). Older save copies are replaced as you play; only the last four are kept.</li>
+    <li>Purchase fingerprints: as long as your account exists, and afterwards only as long as needed to prevent the same order being delivered again or where the law requires.</li>
+    <li>Server error logs: up to 30 days.</li>
+  </ul>
 
-  <h2>10. Changes</h2>
-  <p>If the game ever starts collecting data itself (for example, opt-in analytics), this policy will be updated first, and the game will ask for your consent before anything is collected.</p>
+  <h2>9. Deleting your account and data</h2>
+  <p>You can ask us to delete your Cardinality account at any time. We then delete your sign-in account, your cloud saves and your purchase records linked to it, within 30 days. How to ask: <a href="delete-account.html">simplexgames.net/cardinality/delete-account.html</a>, or email <a href="mailto:4color@simplexgames.net?subject=Delete%20my%20Cardinality%20account">4color@simplexgames.net</a> from the email address you sign in with, with the subject &ldquo;Delete my Cardinality account&rdquo;.</p>
+  <p>Deleting your account does not cancel a Google Play subscription: cancel it in Google Play first. Purchases already made aren&rsquo;t refunded by deleting the account. The copy on your phone is removed when you uninstall the game or clear its data.</p>
 
-  <h2>11. Contact</h2>
-  <p>Questions about this policy: <a href="mailto:4color@simplexgames.net">4color@simplexgames.net</a> (Simplex Games, T&uuml;rkiye).</p>
+  <h2>10. Your rights</h2>
+  <p>Depending on where you live (for example under the GDPR or T&uuml;rkiye&rsquo;s KVKK), you can ask for a copy of your data, its correction or deletion, to restrict or object to its use, or to receive it in a portable form. Email <a href="mailto:4color@simplexgames.net">4color@simplexgames.net</a>; we answer within 30 days. You can also complain to your local data protection authority.</p>
 
-  <p><a href="./">&larr; Cardinality</a></p>
+  <h2>11. Permissions (Android)</h2>
+  <ul>
+    <li><strong>Internet and network state:</strong> to sign in, save to the cloud, verify purchases and load the optional ads.</li>
+    <li><strong>Google Play billing and licence check:</strong> to buy items and check the game came from Google Play.</li>
+    <li><strong>Advertising ID and ad services:</strong> added by Google&rsquo;s ads library, so AdMob can show and measure ads.</li>
+    <li><strong>Vibrate:</strong> haptic feedback. <strong>Bluetooth:</strong> wireless game controllers.</li>
+    <li><strong>Notifications (optional):</strong> only if you turn on reminders. They&rsquo;re scheduled on your phone; nothing is sent from a server.</li>
+    <li>Some Google libraries list biometric, wake-lock or foreground-service permissions; the game doesn&rsquo;t use your fingerprint or face.</li>
+  </ul>
+  <p>The game does not ask for your precise location, contacts, camera, microphone or files.</p>
+
+  <h2>12. Children</h2>
+  <p>The game is meant for players aged 13 and over. We don&rsquo;t knowingly collect personal data from children under 13; if you believe a child has created an account, contact us and we will delete it.</p>
+
+  <h2>13. Changes</h2>
+  <p>If we change this policy, we&rsquo;ll update the date above and, for significant changes, tell you in the game or its release notes before they apply.</p>
+
+  <h2>14. Contact</h2>
+  <p>Questions about this policy or your data: <a href="mailto:4color@simplexgames.net">4color@simplexgames.net</a> (Simplex Games, T&uuml;rkiye).</p>
+
+  <p><a href="./">&larr; Cardinality</a> &middot; <a href="terms.html">Terms of Service</a> &middot; <a href="delete-account.html">Delete your account</a></p>
 </body>
 </html>
