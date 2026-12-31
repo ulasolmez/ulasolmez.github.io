@@ -44,6 +44,7 @@ a { color: var(--sky); }
 @keyframes drift { from { transform: scale(1.04) translateY(0); } to { transform: scale(1.1) translateY(-1.5%); } }
 .hero-inner { position: relative; max-width: 960px; }
 .logo { margin: 0 auto 1.5rem; width: min(820px, 92vw); filter: drop-shadow(0 6px 0 rgba(0, 0, 0, .6)); animation: bob 3.2s ease-in-out infinite; }
+.logo img { display: block; width: 100%; height: auto; }
 @keyframes bob { 50% { transform: translateY(-6px); } }
 .tagline { margin: 0 0 1.25rem; display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem .9rem; }
 .tagline .px { display: inline-block; }
